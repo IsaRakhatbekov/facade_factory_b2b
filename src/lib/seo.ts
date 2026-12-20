@@ -31,10 +31,10 @@ export const SITE_KEYWORDS = [
 
 export const CONTACTS = {
 	/** Международный формат — обязателен для микроразметки и tel:-ссылок. */
-	phone: '+996557000755',
-	phoneDisplay: '+996 557 000 755',
-	whatsapp: 'https://wa.me/996557000755',
-	telegram: 'https://t.me/+996557000755',
+	phone: '+996506430430',
+	phoneDisplay: '+996 506 430 430',
+	whatsapp: 'https://wa.me/996506430430',
+	telegram: 'https://t.me/+996506430430',
 	street: 'Интергельпо 1/15',
 	city: 'Бишкек',
 	country: 'KG',

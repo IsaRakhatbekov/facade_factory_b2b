@@ -43,7 +43,7 @@ const Footer = () => {
 						<div className={styles.socLinksWrapper}>
 							<a
 								className={styles.socLink}
-								href='https://wa.me/996557000755'
+								href={CONTACTS.whatsapp}
 								target='_blank'
 								rel='noopener noreferrer'
 								aria-label='WhatsApp'
@@ -63,7 +63,7 @@ const Footer = () => {
 							</a>
 							<a
 								className={styles.socLink}
-								href='https://t.me/+996557000755'
+								href={CONTACTS.telegram}
 								target='_blank'
 								rel='noopener noreferrer'
 								aria-label='Telegram'
